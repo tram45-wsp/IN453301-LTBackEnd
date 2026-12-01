@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EduHubApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e79aea76f7b4d8768870e1c4c8fb316dda6b3d5c")]
 [assembly: System.Reflection.AssemblyProductAttribute("EduHubApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EduHubApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
