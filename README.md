@@ -54,5 +54,14 @@ psql -h localhost -U postgres -d eduhub_bt02 -f sql/03-queries.sql
 
 ## Nộp bài
 
-- Nhánh nộp bài theo quy ước `IN4533-BT02-<MSSV>`; không đưa mật khẩu thật lên GitHub.
-- Thư mục ảnh chụp màn hình: `docs/images/`.
+- Nhánh nộp bài: `IN4533-BT02-0024418584-ToThiBichTram` (không đưa mật khẩu thật lên GitHub).
+- Ảnh chụp màn hình kết quả chạy thực tế trong `docs/images/`:
+
+### Kết nối PostgreSQL & tạo lược đồ
+![Kết nối PostgreSQL và tạo bảng](docs/images/01-postgres-connect.png)
+
+### Nạp dữ liệu mẫu & chạy truy vấn SQL
+![Kết quả nạp dữ liệu và truy vấn SQL](docs/images/02-sql-queries.png)
+
+### Kiểm thử Minimal API với curl
+![Kết quả kiểm thử API](docs/images/03-api-test-results.png)
